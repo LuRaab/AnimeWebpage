@@ -1,15 +1,15 @@
 # Anime Database
 
-A full-stack web app for browsing and managing anime, their characters and their power systems.
+A full-stack web app for browsing and managing anime, characters, and power systems.
 
 **[View the live demo](https://YOUR-USERNAME.github.io/anime-database/)**
 
 ## Features
 
-- Browse anime with genre and rating
+- Browse anime by genre and rating
 - Browse characters and power systems
 - View the details of a selected entry
-- Add, update and delete records
+- Add, update, and delete records
 
 ## Tech stack
 
@@ -29,7 +29,7 @@ GitHub Pages hosts static files only, so the demo does not run the C# API or SQL
 
 ## API endpoints
 
-The front end uses these routes. `{resource}` is `Anime`, `Character` or `PowerSystem`.
+The front end uses these routes. `{resource}` is `Anime`, `Characte,r` or `PowerSystem`.
 
 | Method | Route | Action |
 |---|---|---|
@@ -41,7 +41,7 @@ The front end uses these routes. `{resource}` is `Anime`, `Character` or `PowerS
 
 ## Running the full version locally
 
-**Requirements:** Visual Studio 2022, the .NET SDK and SQL Server Express.
+**Requirements:** Visual Studio 2022, the .NET SDK, and SQL Server Express.
 
 1. Clone the repository.
 2. Create the database by running `database.sql` in SQL Server Management Studio.
@@ -51,11 +51,11 @@ The front end uses these routes. `{resource}` is `Anime`, `Character` or `PowerS
 
 ## Future improvements
 
-- Add authentication to protect create, update and delete
+- Add authentication to protect create, update, and delete
 - Deploy the API and database online
 - Show anime titles instead of ID numbers in the forms
 
 ## Author
 
-**Your Name**, first-year Computer Science student seeking internship opportunities.
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [Email](mailto:you@example.com)
+Lucas Raab, first-year Computer Science student seeking internship opportunities.
+[LinkedIn](www.linkedin.com/in/lucas-raab-b35234376) · [Email](Luraab07@gmail.com)
