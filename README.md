@@ -159,5 +159,5 @@ The website files are organized as follows:
 
 Computer Science student seeking software engineering internship opportunities.
 
-- LinkedIn: [View my profile](www.linkedin.com/in/lucas-raab-b35234376)
+- LinkedIn: [View my profile](https://www.linkedin.com/in/lucas-raab-b35234376/)
 - Email: [you@example.com](Luraab07@gmail.com)
