@@ -1,35 +1,99 @@
 # Anime Database
 
-A full-stack web app for browsing and managing anime, characters, and power systems.
+A full-stack web application for browsing and managing anime, characters and power systems. It combines an HTML, CSS and JavaScript front end with a C# ASP.NET Core REST API and a Microsoft SQL Server database.
 
-**[View the live demo]( https://luraab.github.io/AnimeWebpage/)**
+Building this project helped me develop practical full-stack skills, from designing pages to connecting them to an API and a relational database.
+
+**[View the live demo](https://YOUR-USERNAME.github.io/anime-database/)**
+
+## Contents
+
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Technology stack](#technology-stack)
+- [About the live demo](#about-the-live-demo)
+- [Project structure](#project-structure)
+- [API endpoints](#api-endpoints)
+- [Running the full version locally](#running-the-full-version-locally)
+- [What I learned](#what-i-learned)
+- [Future improvements](#future-improvements)
+- [Author](#author)
+
+## Screenshots
+
+### Anime browsing page
+
+_Screenshot coming soon._
+<!-- ![Anime browsing page](screenshots/YOUR-ANIME-IMAGE.png) -->
+
+### Character browsing page
+
+_Screenshot coming soon._
+<!-- ![Character browsing page](screenshots/YOUR-CHARACTER-IMAGE.png) -->
+
+### Power systems page
+
+_Screenshot coming soon._
+<!-- ![Power systems page](screenshots/YOUR-POWER-SYSTEM-IMAGE.png) -->
+
+### Add and update forms
+
+_Screenshot coming soon._
+<!-- ![Add and update forms](screenshots/YOUR-FORM-IMAGE.png) -->
 
 ## Features
 
-- Browse anime by genre and rating
-- Browse characters and power systems
-- View the details of a selected entry
-- Add, update, and delete records
+- **Browse** anime, characters and power systems
+- **View details** of a selected entry
+- **Create** new records
+- **Read** records displayed as cards
+- **Update** existing records
+- **Delete** records
 
-## Tech stack
+## Technology stack
 
-| Layer | Technology |
+| Area | Technology |
 |---|---|
 | Front end | HTML, CSS, JavaScript |
-| Back end | C#, ASP.NET Core Web API |
+| Back end | C#, ASP.NET Core Web API (REST) |
 | Database | Microsoft SQL Server |
-| API documentation | Swagger (development only) |
+| API documentation | Swagger (development environment only) |
 
 ## About the live demo
 
-GitHub Pages hosts static files only, so the demo does not run the C# API or SQL Server. A script (`JavaScript/demo-api.js`) simulates the API in the browser.
+GitHub Pages hosts only static files, so the live demo does not run the C# API or SQL Server. Instead, `JavaScript/demo-api.js` simulates the back-end API in the browser.
 
-- Changes are saved only in your browser.
-- **Reset data** restores the original records.
+- Changes are stored locally in your browser.
+- **Reset data** restores the original demo records.
+
+## Project structure
+
+The website files are organized as follows:
+
+```text
+.
+├── index.html
+├── HtmlPages/
+│   ├── Anime.html
+│   ├── Characters.html
+│   └── PowerSystem.html
+├── JavaScript/
+│   ├── Characters.js
+│   ├── JS.js
+│   ├── PowerSystem.js
+│   ├── data.js
+│   └── demo-api.js
+├── Styles/
+│   ├── CharactersStyles.css
+│   ├── MainWebpageStyles.css
+│   ├── PowerSystemStyles.css
+│   └── Styles.css
+└── README.md
+```
 
 ## API endpoints
 
-The front end uses these routes. `{resource}` is `Anime`, `Characte,r` or `PowerSystem`.
+`{resource}` is `Anime`, `Character` or `PowerSystem`.
 
 | Method | Route | Action |
 |---|---|---|
@@ -41,21 +105,59 @@ The front end uses these routes. `{resource}` is `Anime`, `Characte,r` or `Power
 
 ## Running the full version locally
 
-**Requirements:** Visual Studio 2022, the .NET SDK, and SQL Server Express.
+### Requirements
 
-1. Clone the repository.
-2. Create the database by running `database.sql` in SQL Server Management Studio.
-3. Update the connection string to match your SQL Server instance.
-4. Open `AnimeApi.sln` and run the project with the **https** profile. The front end expects the API at `https://localhost:7217`.
-5. Open the original front end's `index.html` in your browser.
+- Visual Studio 2022
+- .NET SDK
+- SQL Server Express
+- SQL Server Management Studio
+
+### Setup
+
+1. **Clone the repository.**
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/anime-database.git
+   ```
+
+2. **Create the database.** Run `database.sql` in SQL Server Management Studio.
+3. **Set the connection string** to match your SQL Server instance.
+4. **Start the API.** Open `AnimeApi.sln` and run the project with the **https** profile. The API is expected at `https://localhost:7217`.
+5. **Switch the front end to the real API.** In the three files in `HtmlPages/`, remove the line that loads `demo-api.js`.
+6. **Open `index.html`** in your browser.
+
+## What I learned
+
+- Building and consuming REST APIs
+- Connecting a front end to a back end
+- Working with a relational database in SQL Server
+- Implementing CRUD operations
+- Using JavaScript to display and manage data dynamically
+- Troubleshooting application integration
 
 ## Future improvements
 
-- Add authentication to protect create, update, and delete
+**User experience**
+
+- Show names instead of ID numbers in forms
+- Add search and filtering
+- Improve the mobile layout
+
+**Reliability and security**
+
+- Add authentication for create, update and delete actions
+- Strengthen form validation
+- Write API tests
+
+**Deployment**
+
 - Deploy the API and database online
-- Show anime titles instead of ID numbers in the forms
 
 ## Author
 
-Lucas Raab, first-year Computer Science student seeking internship opportunities.
-[LinkedIn](www.linkedin.com/in/lucas-raab-b35234376) · [Email](Luraab07@gmail.com)
+**Your Name**
+
+Computer Science student seeking software engineering internship opportunities.
+
+- LinkedIn: [View my profile](https://www.linkedin.com/in/YOUR-PROFILE)
+- Email: [you@example.com](mailto:you@example.com)
