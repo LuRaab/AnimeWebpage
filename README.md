@@ -1,6 +1,6 @@
 # Anime Database
 
-A full-stack web application for browsing and managing anime, characters and power systems. It combines an HTML, CSS and JavaScript front end with a C# ASP.NET Core REST API and a Microsoft SQL Server database.
+A full-stack web application for browsing and managing anime, characters and power systems. It combines an HTML, CSS, and JavaScript front end with a C# ASP.NET Core REST API and a Microsoft SQL Server database.
 
 Building this project helped me develop practical full-stack skills, from designing pages to connecting them to an API and a relational database.
 
@@ -114,16 +114,16 @@ The website files are organized as follows:
 
 ### Setup
 
-1. **Clone the repository.**
+1. **Clone the repository. ** ****
 
    ```bash
    git clone https://github.com/YOUR-USERNAME/anime-database.git
    ```
 
-2. **Create the database.** Run `database.sql` in SQL Server Management Studio.
+2. **Create the database. **** Run `database.sql` in SQL Server Management Studio.
 3. **Set the connection string** to match your SQL Server instance.
 4. **Start the API.** Open `AnimeApi.sln` and run the project with the **https** profile. The API is expected at `https://localhost:7217`.
-5. **Switch the front end to the real API.** In the three files in `HtmlPages/`, remove the line that loads `demo-api.js`.
+5. **Switch the front end to the real API. ** **** In the three files in `HtmlPages/`, remove the line that loads `demo-api.js`.
 6. **Open `index.html`** in your browser.
 
 ## What I learned
@@ -145,7 +145,7 @@ The website files are organized as follows:
 
 **Reliability and security**
 
-- Add authentication for create, update and delete actions
+- Add authentication for create, update, and delete actions
 - Strengthen form validation
 - Write API tests
 
@@ -157,7 +157,7 @@ The website files are organized as follows:
 
 **Your Name**
 
-Computer Science student seeking software engineering internship opportunities.
+Computer Science student seeking a software engineering internship.
 
 - LinkedIn: [View my profile](https://www.linkedin.com/in/lucas-raab-b35234376/)
-- Email: [you@example.com](Luraab07@gmail.com)
+- Email: [Luraab07@gmail.com)](Luraab07@gmail.com)
