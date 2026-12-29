@@ -158,4 +158,4 @@ The website files are organized as follows:
 Computer Science student seeking a software engineering internship.
 
 - LinkedIn: [View my profile](https://www.linkedin.com/in/lucas-raab-b35234376/)
-- Email: [Luraab07@gmail.com)](Luraab07@gmail.com)
+- Email: [Luraab07@gmail.com](Luraab07@gmail.com)
