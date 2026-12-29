@@ -4,7 +4,7 @@ A full-stack web application for browsing and managing anime, characters and pow
 
 Building this project helped me develop practical full-stack skills, from designing pages to connecting them to an API and a relational database.
 
-**[View the live demo](https://YOUR-USERNAME.github.io/anime-database/)**
+**[View the live demo](https://luraab.github.io/AnimeWebpage/)**
 
 ## Contents
 
@@ -23,23 +23,21 @@ Building this project helped me develop practical full-stack skills, from design
 
 ### Anime browsing page
 
-_Screenshot coming soon._
-<!-- ![Anime browsing page](screenshots/YOUR-ANIME-IMAGE.png) -->
+<img width="1037" height="583" alt="image" src="https://github.com/user-attachments/assets/1d4e4479-bdc9-4b4c-9c8b-0ca8e4293849" />
+
 
 ### Character browsing page
 
 _Screenshot coming soon._
-<!-- ![Character browsing page](screenshots/YOUR-CHARACTER-IMAGE.png) -->
 
 ### Power systems page
 
-_Screenshot coming soon._
-<!-- ![Power systems page](screenshots/YOUR-POWER-SYSTEM-IMAGE.png) -->
+<img width="1076" height="647" alt="image" src="https://github.com/user-attachments/assets/3878bb6e-68c9-4fe2-8866-bed9c1c29fb0" />
+
 
 ### Add and update forms
 
-_Screenshot coming soon._
-<!-- ![Add and update forms](screenshots/YOUR-FORM-IMAGE.png) -->
+<img width="321" height="382" alt="image" src="https://github.com/user-attachments/assets/9ae5deac-2bfc-4698-ab9b-dc8bf5a1d844" />
 
 ## Features
 
@@ -155,7 +153,7 @@ The website files are organized as follows:
 
 ## Author
 
-**Your Name**
+**Lucas Raab**
 
 Computer Science student seeking a software engineering internship.
 
