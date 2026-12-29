@@ -1,0 +1,75 @@
+body
+{
+      background: linear-gradient( #FF70A6 0%, #A0E7E5 100%);
+        background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+#Character-Cards-Container
+{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.character-card
+{  background: linear-gradient(135deg, #FFF3B0, #F7C8E0); 
+
+    opacity: 0.7;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+   max-width: 500px;
+   width: 100%;
+}
+.character-card p {
+    font-size: 14px;
+    }
+    #navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  text-align: center;
+    }
+    #navigation {
+        background: rgba(255, 255, 255, 0.45);
+          backdrop-filter: blur(8px);            
+          padding: 12px 0;
+          border-bottom: 3px solid #FFB6C9;
+          border-radius: 0 0 12px 12px;
+
+    }
+  #navigation ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+#navigation li {
+  display: inline-block;
+  margin: 0 18px;
+}
+
+#navigation a {
+  color: #FF70A6;           /* cute pink text */
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 50px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  transition: 0.25s;
+
+}
+
+
+#navigation ul li a:hover {
+ background: linear-gradient(135deg, #FFF3B0, #F7C8E0);
+  color: #2B2B36;  
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    font-size: 65px;
+  transition: color 0.25s, font-size 0.35s;
+}
+
+/* Readability: darker pink links on the pale menu bar */
+#navigation a { color: #a3154f; }

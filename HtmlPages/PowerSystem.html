@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Power System</title>
+
+    <link rel="stylesheet" href="../Styles/PowerSystemStyles.css" />
+
+</head>
+<body>
+       <div id="navigation">
+<ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="Anime.html">Anime</a></li>
+    <li><a href="Characters.html">Characters</a></li>
+    <li><a href="PowerSystem.html">Power Systems</a></li>
+</ul>
+</div>
+<h1>Welcome to my Power System webpage</h1>
+
+<div id="PowerSystem-Cards-Container"></div>
+     <h3>Update Power System Info</h3>
+
+<select id="PowerSystemDropDown">
+
+  <option value="">Select a Power System</option>
+</select>
+<form id="updateForm">
+  <br>
+  <label>
+    Name:
+    <input type="text" id="newname" name="name" placeholder="Enter new name" >
+  </label>
+ <br> <label>
+    Origin:
+    <input type="text" id="neworigin" name="origin" placeholder="Enter new origin" >
+  </label>
+  <br>
+  <label>
+    Anime ID:
+    <input type="number" id="newanimeId" name="anime_id" placeholder="Enter anime ID">
+  </label>
+  <br>
+  <label>
+    Character ID:
+    <input type="number" id="newcharacterId" name="character_id" placeholder="Enter character ID">
+  </label>
+  <br><button type="submit">Update Power System</button>
+</form>
+<div id="UpdateStatusMessage"></div>
+<h2>Delete Power System</h2>
+<br>
+<form id="deleteForm">
+  <select id="PowerSystemdeletion" required>
+  </select>
+  <br><button type="submit" id="DeleteButton">Delete</button>
+</form>
+<p id="deleteStatus"></p>
+<form id="CreateForm">
+  <h3>Add Power System</h3>
+   <label>
+    Name:
+    <input type="text" id="Createname" name="name" placeholder="Enter new name" >
+  </label>
+  <br><label>
+    Origin:
+    <input type="text" id="CreateOrigin" name="origin" placeholder="Enter new origin" >
+   
+  </label>
+ <br><label>
+    Anime ID:
+    <input type="number" id="CreateanimeId" name="anime_id" placeholder="Enter anime ID">
+  </label>
+  <br><label>
+  Character ID:
+    <input type="number" id="CreatecharacterId" name="character_id" placeholder="Enter character ID">
+</label>
+  <br><button type="submit">Create Power System</button>
+</form>
+<p id="creationStatus"></p>
+<h1>Select a Power System for Details</h1>
+<form id="SelectedPowerSystemForm">
+    <br>
+    <select id="SelectedPowerSystemDropdown">
+        <option value="">Select a Power System for Details</option>
+    </select>
+</form>
+<div id="SelectedPowerSystemDetails"></div>
+<div id="statusMessage"></div>
+
+    <script src="../JavaScript/data.js"></script>
+<script src="../JavaScript/demo-api.js"></script>
+<script src="../JavaScript/PowerSystem.js"></script>
+</body>
+</html>

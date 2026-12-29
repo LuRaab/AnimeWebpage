@@ -1,0 +1,31 @@
+body
+{
+    background: linear-gradient( #FFF3B0 0%, #A8E6CF 100%);
+
+    background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.container
+{
+   display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+.card
+{
+   background: linear-gradient(135deg, #FFCCE7 0%, #B5EAEA 100%);
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    border: #89CFF0 2px solid;
+    max-width: 500px;
+    width: 100%;
+}
+.card:hover
+{
+    transform: scale(1.05);
+    transition: transform 0.3s;
+  transition: color 0.25s, font-size 0.35s;
+}

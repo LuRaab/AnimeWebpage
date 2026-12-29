@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Characters</title>
+
+    <link rel="stylesheet" href="../Styles/CharactersStyles.css" />
+
+</head>
+<body>
+     <div id="navigation">
+<ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="Anime.html">Anime</a></li>
+    <li><a href="Characters.html">Characters</a></li>
+    <li><a href="PowerSystem.html">Power Systems</a></li>
+</ul>
+</div>
+<h1>Welcome to my Characters webpage</h1>
+
+<div id="Character-Cards-Container"></div>
+     <h3>Update Character Info</h3>
+
+<select id="CharactersDropDown">
+
+  <option value="">Select an Character</option>
+</select>
+<form id="updateForm">
+  <label>
+    Name:
+    <br><input type="text" id="newname" name="name" placeholder="Enter new name" ><br>
+  </label>
+  <label>
+    Role:
+    <br><input type="text" id="newrole" name="role" placeholder="Enter new role" ><br>
+  </label>
+  <label>
+    animeId:
+    <br><input type="number" id="newanimeId" name="anime_id" placeholder="Enter anime ID" ><br>
+  <br><button id="updateButton" type="submit">Update Character</button>
+</form>
+<div id="UpdateStatusMessage"></div>
+<h2>Delete Character</h2>
+<br>
+<form id="deleteForm">
+  <select id="CharacterDeletion" required>
+  </select>
+  <button type="submit" id="DeleteButton">Delete</button>
+</form>
+<p id="deleteStatus"></p>
+<form id="CreateForm">
+  <h3>Add Character</h3>
+   <label>
+    Name:
+    <br><input type="text" id="Createanime" name="Createname" placeholder="Enter new name" >
+  </label>
+  <br>
+  <label>
+    Role:
+    <br><input type="text" id="Creategenre" name="role" placeholder="Enter new role" >
+
+  </label>
+  <br>
+  <label>
+    animeId:
+    <br><input type="number" id="CreateanimeId" name="anime_id" placeholder="Enter anime ID" >
+  </label>
+ 
+  <br><button type="submit">add Character</button>
+</form>
+<p id="creationStatus"></p>
+<h1>Select a Character for Details</h1>
+<form id="SelectedCharacterForm">
+    <br>
+    <select id="SelectedCharacterDropdown">
+        <option value="">Select a Character for Details</option>
+    </select>
+</form>
+<div id="SelectedCharacterDetails"></div>
+<div id="statusMessage"></div>
+    <script src="../JavaScript/data.js"></script>
+<script src="../JavaScript/demo-api.js"></script>
+<script src="../JavaScript/Characters.js"></script>
+</body>
+</html>
