@@ -2,7 +2,7 @@
 
 A full-stack web app for browsing and managing anime, characters, and power systems.
 
-**[View the live demo](https://YOUR-USERNAME.github.io/anime-database/)**
+**[View the live demo]( https://luraab.github.io/AnimeWebpage/)**
 
 ## Features
 
