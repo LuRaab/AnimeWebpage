@@ -21,7 +21,7 @@ const SEED = {
   },
   {
    "anime_id": 4,
-   "title": "Demon Slayer",
+   "title": "Demon Slayer: Kimetsu no Yaiba",
    "genre": "Action",
    "rating": 9.3
   },

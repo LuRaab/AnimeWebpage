@@ -52,6 +52,9 @@ async function addCover(card, anime) {
     const img = document.createElement("img");
     img.src = url;
     img.alt = anime.title;
-    img.onerror = () => img.remove();
+    img.onerror = () => {
+    console.error(`Failed to load cover for ${anime.title}:`, url);
+    img.remove();
+};
     card.prepend(img);
 }
