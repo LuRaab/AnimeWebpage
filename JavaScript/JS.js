@@ -73,6 +73,8 @@ function createAnimeCards(data) {
         rating.classList.add("anime-rating");
 
         card.append(title, genre, rating);
+        addCover(card, anime);
+        
         container.appendChild(card);
     });
 }
