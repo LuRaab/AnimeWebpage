@@ -1,7 +1,7 @@
 // Gets covers from AniList and saves each address, so refreshing doesn't ask again
 const realFetch = window.fetch.bind(window); // demo-api.js replaces fetch later
 const pending = new Map();
-const Covers = {
+const COVERS = {
     "To Be Hero x": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx156092-yHqgQZOF2mbg.jpg",
     "My Hero Academia": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21459-nYh85uj2Fuwr.jpg",
     "One Piece": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
